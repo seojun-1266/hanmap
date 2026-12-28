@@ -1,0 +1,31 @@
+{
+  "name": "HANMAP · 한성 트랙 로드맵",
+  "short_name": "HANMAP",
+  "description": "한성대 트랙 조합의 이수 현황과 졸업요건을 확인하고 학기별 로드맵을 만드는 학생 공모전 출품작",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#013b90",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
