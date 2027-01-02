@@ -2,7 +2,7 @@
 // 저장본을 보여 줬으면 화면에 알리고, 그 뒤에 새 버전을 받았으면 그것도 알린다. 브라우저의 자체 저장(HTTP 캐시)은 서버에 다시 물어본 뒤에만 쓴다(cache:'no-cache').
 // 학교 일정 구독 파일(.ics)은 저장하지 않는다: 캘린더 앱이 늘 새 파일을 받아야 한다. 학생이 입력한 자료는 여기서 다루지 않는다(브라우저 저장소에만 있다).
 // 저장 이름에 이 앱의 주소(폴더)를 넣는다: 같은 도메인의 다른 폴더에 올린 앱이 서로의 저장본을 지우지 않는다.
-const PREFIX='hanmap:'+new URL('./',self.location.href).pathname+':',CACHE=PREFIX+'ec6a6275846b',PAGE='./',FILES=['manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
+const PREFIX='hanmap:'+new URL('./',self.location.href).pathname+':',CACHE=PREFIX+'92128e48fc40',PAGE='./',FILES=['manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>Promise.all([c.add(new Request(PAGE,{cache:'reload'})),...FILES.map(f=>c.add(f).catch(()=>{}))])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 const served=new Map(); // 저장본을 보여 준 화면 → {why, newer}

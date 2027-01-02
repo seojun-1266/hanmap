@@ -1,2 +1,3 @@
 *.ics -text
 *.html -text
+*.json -text
